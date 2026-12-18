@@ -36,7 +36,7 @@ Build a small, low-cost SOC environment to practice what a security analyst does
 
 ### Attack Map
 
-![Attack map showing the sources of login attempts against the honeypot](main/image (3).png)
+![Attack map showing the sources of login attempts against the honeypot](image(3).png)
 
 *Source locations of failed login attempts against the honeypot over [24] hours.*
 
