@@ -67,6 +67,7 @@ WindowsEvents
 ```
 
 ![KQL query and results in Microsoft Sentinel](./kql-query.png)
+![pt2](./image (3).png)
 
 *What the query does:* It reads the Windows `SecurityEvent` table and keeps only failed logons (`EventID == 4625`). It then matches each source IP against the `geoip` watchlist with `ipv4_lookup` to add city, country and coordinates. Finally it counts failures per IP and location and builds a readable `friendly_location` label for the map.
 
