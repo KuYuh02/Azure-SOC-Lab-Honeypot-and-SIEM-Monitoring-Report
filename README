@@ -40,7 +40,7 @@ Build a small, low-cost SOC environment to practice what a security analyst does
 
 ### Attack Map
 
-![Attack map showing the sources of failed login attempts against the honeypot](images/attack-map.png)
+[Attack map showing the sources of failed login attempts against the honeypot](image(5).png)
 
 *Source locations of failed login attempts against the honeypot, colored by failure count.*
 
@@ -66,7 +66,7 @@ WindowsEvents
 | project FailureCount, AttackerIp = IpAddress, latitude, longitude, city = cityname, country = countryname, friendly_location = strcat(cityname, " (", countryname, ")");
 ```
 
-![KQL query and results in Microsoft Sentinel](images/kql-query.png)
+![KQL query and results in Microsoft Sentinel](image(4).png)
 
 *What the query does:* It reads the Windows `SecurityEvent` table and keeps only failed logons (`EventID == 4625`). It then matches each source IP against the `geoip` watchlist with `ipv4_lookup` to add city, country and coordinates. Finally it counts failures per IP and location and builds a readable `friendly_location` label for the map.
 
